@@ -13,6 +13,8 @@ Output(s) of Interest - please click on link to see example file when applicable
 |------------------|-----------|---------|
 | Consensus Genome | Fasta     | [WA0868782-CoV138-VH00453-221230_L1.ivar.consensus.fasta](https://github.com/DOH-HNH0303/wadoh-seq-pipes/blob/main/sars-cov-2-wgs/example_files/WA0868782-CoV138-VH00453-221230_L1.ivar.consensus.fasta)    |
 
+### QC Pass/Fail Metrics
+
 <br/><br/>
 ### Sequence Processing Pipeline
 ##### [TheiaCoV_Illumina_PE](https://public-health-viral-genomics-theiagen.readthedocs.io/en/latest/theiacov_characterization_workflows.html)
