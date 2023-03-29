@@ -1,5 +1,5 @@
 # SARS-CoV-2 WGS Sequence Analysis
-This pipeline takes in WGS sequences and outputs consensus genomes
+This pipeline takes in WGS fastq sequences and outputs consensus genomes as fasta files
 
 ### Contact Us
 ##### Bioinformatician: [Holly Halstead](mailto:holly.halstead@doh.wa.gov)
