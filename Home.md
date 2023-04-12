@@ -37,7 +37,7 @@ Fastq files contain raw sequence data that comes directly off sequencing technol
 
 <br>
 
-What paired forward and reverse fastq files look like:
+What the first few lines of paired forward and reverse fastq files look like:
 
 [WA0868782-CoV138-VH00453-221230_L1_**1**.clean.fastq](https://github.com/DOH-HNH0303/wadoh-seq-pipes/blob/main/sars-cov-2-wgs/example_files/WA0868782-CoV138-VH00453-221230_L1_1.clean.fastq.gz)
 ```
