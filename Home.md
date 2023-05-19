@@ -11,13 +11,13 @@ This page contains info on:
 
 ### The Sequence Analysis Pipelines Currently Available at the Washingtons State Department of Health include:
 * [SARS‑CoV‑2 WGS](https://github.com/DOH-HNH0303/wadoh-seq-pipes/wiki/SARS-CoV-2-WGS)
-* SARS‑CoV‑2 Wastewater
+* SARS‑CoV‑2 Wastewater - Holly
 
 ### Pipelines in Development include:
-* Corynebacterium diphtheriae WGS
-* Legionella WGS
-* Mycobacterium tuberculosis (TB) WGS
-* Bacterial Hospital Acquired Infections (HAI) WGS 
+* Corynebacterium diphtheriae WGS -Holly
+* Legionella WGS - Holly
+* Mycobacterium tuberculosis (TB) WGS - Kristen
+* Bacterial Hospital Acquired Infections (HAI) WGS - Drew
 
 <br>
 
