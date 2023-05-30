@@ -27,4 +27,7 @@ Output(s) of Interest - please click on link to see example file when applicable
 
 ### QC Pass/Fail Metrics
 
+<br/><br/>
+### Sequence Processing Pipeline
+
 ### Other Useful Files
