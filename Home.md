@@ -11,7 +11,7 @@ This page contains info on:
 
 ### The Sequence Analysis Pipelines Currently Available at the Washingtons State Department of Health include:
 * [SARS‑CoV‑2 WGS](https://github.com/DOH-HNH0303/wadoh-seq-pipes/wiki/SARS-CoV-2-WGS)
-* SARS‑CoV‑2 Wastewater - Holly
+* [SARS‑CoV‑2 Wastewater](https://github.com/DOH-HNH0303/wadoh-seq-pipes/wiki/SARS%E2%80%91CoV%E2%80%912-Wastewater)
 
 ### Pipelines in Development include:
 * Corynebacterium diphtheriae WGS -Holly
